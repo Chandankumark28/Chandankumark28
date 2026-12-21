@@ -1,0 +1,30 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 300" width="1200" height="300">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#0B0B0C"/>
+      <stop offset="1" stop-color="#101820"/>
+    </linearGradient>
+    <pattern id="grid" width="32" height="32" patternUnits="userSpaceOnUse">
+      <path d="M32 0H0V32" fill="none" stroke="#1C2A33" stroke-width="1"/>
+    </pattern>
+  </defs>
+  <rect width="1200" height="300" rx="16" fill="url(#bg)"/>
+  <rect width="1200" height="300" rx="16" fill="url(#grid)" opacity="0.6"/>
+  <!-- neural-net motif -->
+  <g stroke="#14B8A6" stroke-width="1.2" opacity="0.55">
+    <line x1="860" y1="80" x2="960" y2="60"/><line x1="860" y1="80" x2="960" y2="150"/><line x1="860" y1="80" x2="960" y2="240"/>
+    <line x1="860" y1="150" x2="960" y2="60"/><line x1="860" y1="150" x2="960" y2="150"/><line x1="860" y1="150" x2="960" y2="240"/>
+    <line x1="860" y1="220" x2="960" y2="60"/><line x1="860" y1="220" x2="960" y2="150"/><line x1="860" y1="220" x2="960" y2="240"/>
+    <line x1="960" y1="60" x2="1070" y2="110"/><line x1="960" y1="150" x2="1070" y2="110"/><line x1="960" y1="240" x2="1070" y2="110"/>
+    <line x1="960" y1="60" x2="1070" y2="190"/><line x1="960" y1="150" x2="1070" y2="190"/><line x1="960" y1="240" x2="1070" y2="190"/>
+  </g>
+  <g fill="#0B0B0C" stroke="#14B8A6" stroke-width="2">
+    <circle cx="860" cy="80" r="9"/><circle cx="860" cy="150" r="9"/><circle cx="860" cy="220" r="9"/>
+    <circle cx="960" cy="60" r="9"/><circle cx="960" cy="150" r="9"/><circle cx="960" cy="240" r="9"/>
+  </g>
+  <g fill="#F59E0B"><circle cx="1070" cy="110" r="10"/><circle cx="1070" cy="190" r="10"/></g>
+  <text x="70" y="118" font-family="JetBrains Mono, Consolas, monospace" font-size="18" fill="#14B8A6">$ whoami</text>
+  <text x="70" y="172" font-family="Segoe UI, Helvetica, Arial, sans-serif" font-size="52" font-weight="700" fill="#F5F5F5">Chandan Kumar K</text>
+  <text x="70" y="214" font-family="Segoe UI, Helvetica, Arial, sans-serif" font-size="21" fill="#A3B1BA">ML &amp; Deep Learning · Backend &amp; Monitoring Systems · Data Analytics</text>
+  <rect x="70" y="236" width="120" height="4" rx="2" fill="#F59E0B"/>
+</svg>
