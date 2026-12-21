@@ -1,30 +1,103 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 300" width="1200" height="300">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 320" width="1200" height="320">
+  <style>
+    svg { --bg1:#07090C; --bg2:#0E1A22; --grid:#16252E; --acc:#14B8A6; --acc2:#F59E0B; --acc3:#38BDF8; --txt:#F5F7FA; --sub:#9FB0BA; --node:#07090C; }
+    .mono { font-family: 'JetBrains Mono', Consolas, 'Courier New', monospace; }
+    .sans { font-family: 'Segoe UI', Helvetica, Arial, sans-serif; }
+    .fade { opacity: 0; animation: fade .8s ease-out forwards; }
+    .up { opacity: 0; animation: up .9s cubic-bezier(.2,.8,.2,1) forwards; }
+    @keyframes fade { to { opacity: 1; } }
+    @keyframes up { from { opacity: 0; transform: translateY(14px); } to { opacity: 1; transform: none; } }
+    .cursor { animation: blink 1s steps(1) infinite; }
+    @keyframes blink { 50% { opacity: 0; } }
+    .grid { animation: pan 12s linear infinite; }
+    @keyframes pan { to { transform: translate(-40px, -40px); } }
+    .blob { animation: drift 14s ease-in-out infinite alternate; }
+    .blob2 { animation: drift 18s ease-in-out infinite alternate-reverse; }
+    @keyframes drift { from { transform: translate(0,0); } to { transform: translate(60px, 30px); } }
+    .edge { fill: none; stroke: var(--acc); stroke-width: 1.2; opacity: .28; }
+    .pulse { fill: none; stroke: var(--acc3); stroke-width: 2.4; stroke-linecap: round; stroke-dasharray: 10 220; animation: flow 2.4s linear infinite; }
+    @keyframes flow { from { stroke-dashoffset: 230; } to { stroke-dashoffset: 0; } }
+    .n { fill: var(--node); stroke: var(--acc); stroke-width: 2; transform-box: fill-box; transform-origin: center; animation: beat 2.4s ease-in-out infinite; }
+    .out { fill: var(--acc2); transform-box: fill-box; transform-origin: center; animation: beat 1.6s ease-in-out infinite; }
+    @keyframes beat { 0%,100% { transform: scale(1); } 50% { transform: scale(1.35); } }
+    .ring { fill: none; stroke: var(--acc2); stroke-width: 2; transform-box: fill-box; transform-origin: center; animation: ring 2.2s ease-out infinite; }
+    @keyframes ring { from { transform: scale(1); opacity: .8; } to { transform: scale(3); opacity: 0; } }
+    .bar { transform-origin: 70px 0; transform: scaleX(0); animation: grow 1s 2.2s cubic-bezier(.2,.8,.2,1) forwards; }
+    @keyframes grow { to { transform: scaleX(1); } }
+    .scan { animation: scan 6s ease-in-out infinite; }
+    @keyframes scan { 0% { transform: translateX(-300px); } 100% { transform: translateX(1300px); } }
+    .chip { opacity: 0; animation: chip 9s infinite; }
+    @keyframes chip { 0%,2% { opacity: 0; transform: translateY(8px); } 6%,30% { opacity: 1; transform: none; } 34%,100% { opacity: 0; transform: translateY(-8px); } }
+  </style>
   <defs>
     <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
-      <stop offset="0" stop-color="#0B0B0C"/>
-      <stop offset="1" stop-color="#101820"/>
+      <stop offset="0" style="stop-color:var(--bg1)"/>
+      <stop offset="1" style="stop-color:var(--bg2)"/>
     </linearGradient>
-    <pattern id="grid" width="32" height="32" patternUnits="userSpaceOnUse">
-      <path d="M32 0H0V32" fill="none" stroke="#1C2A33" stroke-width="1"/>
+    <linearGradient id="name" x1="0" y1="0" x2="1200" y2="0" gradientUnits="userSpaceOnUse">
+      <stop offset="0" style="stop-color:var(--txt)"/>
+      <stop offset="0.45" style="stop-color:var(--txt)"/>
+      <stop offset="0.5" style="stop-color:var(--acc)"/>
+      <stop offset="0.55" style="stop-color:var(--txt)"/>
+      <stop offset="1" style="stop-color:var(--txt)"/>
+      <animate attributeName="x1" values="-900;600" dur="4s" repeatCount="indefinite"/>
+      <animate attributeName="x2" values="300;1800" dur="4s" repeatCount="indefinite"/>
+    </linearGradient>
+    <linearGradient id="scan" x1="0" x2="1">
+      <stop offset="0" style="stop-color:var(--acc);stop-opacity:0"/>
+      <stop offset="0.5" style="stop-color:var(--acc);stop-opacity:.10"/>
+      <stop offset="1" style="stop-color:var(--acc);stop-opacity:0"/>
+    </linearGradient>
+    <pattern id="grid" width="40" height="40" patternUnits="userSpaceOnUse">
+      <path d="M40 0H0V40" fill="none" style="stroke:var(--grid)" stroke-width="1"/>
     </pattern>
+    <filter id="blur" x="-50%" y="-50%" width="200%" height="200%"><feGaussianBlur stdDeviation="40"/></filter>
+    <clipPath id="card"><rect width="1200" height="320" rx="18"/></clipPath>
+    <clipPath id="type"><rect x="70" y="92" height="30" width="0"><animate attributeName="width" values="0;11;22;32;43;54;65;76;92" dur="0.9s" begin="0.3s" fill="freeze" calcMode="discrete"/></rect></clipPath>
   </defs>
-  <rect width="1200" height="300" rx="16" fill="url(#bg)"/>
-  <rect width="1200" height="300" rx="16" fill="url(#grid)" opacity="0.6"/>
-  <!-- neural-net motif -->
-  <g stroke="#14B8A6" stroke-width="1.2" opacity="0.55">
-    <line x1="860" y1="80" x2="960" y2="60"/><line x1="860" y1="80" x2="960" y2="150"/><line x1="860" y1="80" x2="960" y2="240"/>
-    <line x1="860" y1="150" x2="960" y2="60"/><line x1="860" y1="150" x2="960" y2="150"/><line x1="860" y1="150" x2="960" y2="240"/>
-    <line x1="860" y1="220" x2="960" y2="60"/><line x1="860" y1="220" x2="960" y2="150"/><line x1="860" y1="220" x2="960" y2="240"/>
-    <line x1="960" y1="60" x2="1070" y2="110"/><line x1="960" y1="150" x2="1070" y2="110"/><line x1="960" y1="240" x2="1070" y2="110"/>
-    <line x1="960" y1="60" x2="1070" y2="190"/><line x1="960" y1="150" x2="1070" y2="190"/><line x1="960" y1="240" x2="1070" y2="190"/>
+
+  <g clip-path="url(#card)">
+    <rect width="1200" height="320" fill="url(#bg)"/>
+    <circle class="blob" cx="980" cy="70" r="130" style="fill:var(--acc)" opacity=".18" filter="url(#blur)"/>
+    <circle class="blob2" cx="250" cy="300" r="150" style="fill:var(--acc2)" opacity=".10" filter="url(#blur)"/>
+    <rect class="grid" width="1300" height="420" fill="url(#grid)" opacity=".7"/>
+    <rect class="scan" x="0" y="0" width="300" height="320" fill="url(#scan)"/>
+
+    <!-- neural network -->
+    <g>
+      <g id="edges">
+        <path class="edge" d="M840 90L950 70"/><path class="edge" d="M840 90L950 160"/><path class="edge" d="M840 90L950 250"/>
+        <path class="edge" d="M840 160L950 70"/><path class="edge" d="M840 160L950 160"/><path class="edge" d="M840 160L950 250"/>
+        <path class="edge" d="M840 230L950 70"/><path class="edge" d="M840 230L950 160"/><path class="edge" d="M840 230L950 250"/>
+        <path class="edge" d="M950 70L1070 120"/><path class="edge" d="M950 160L1070 120"/><path class="edge" d="M950 250L1070 120"/>
+        <path class="edge" d="M950 70L1070 200"/><path class="edge" d="M950 160L1070 200"/><path class="edge" d="M950 250L1070 200"/>
+      </g>
+      <path class="pulse" d="M840 90L950 160L1070 120" style="animation-delay:0s"/>
+      <path class="pulse" d="M840 230L950 70L1070 200" style="animation-delay:.6s"/>
+      <path class="pulse" d="M840 160L950 250L1070 200" style="animation-delay:1.2s"/>
+      <path class="pulse" d="M840 90L950 70L1070 120" style="animation-delay:1.8s"/>
+      <path class="pulse" d="M840 230L950 160L1070 200" style="animation-delay:.9s"/>
+      <circle class="n" cx="840" cy="90" r="9"/><circle class="n" cx="840" cy="160" r="9" style="animation-delay:.4s"/><circle class="n" cx="840" cy="230" r="9" style="animation-delay:.8s"/>
+      <circle class="n" cx="950" cy="70" r="9" style="animation-delay:1.2s"/><circle class="n" cx="950" cy="160" r="9" style="animation-delay:1.6s"/><circle class="n" cx="950" cy="250" r="9" style="animation-delay:2s"/>
+      <circle class="ring" cx="1070" cy="120" r="10"/><circle class="ring" cx="1070" cy="200" r="10" style="animation-delay:1.1s"/>
+      <circle class="out" cx="1070" cy="120" r="10"/><circle class="out" cx="1070" cy="200" r="10" style="animation-delay:.8s"/>
+    </g>
+
+    <!-- text -->
+    <g clip-path="url(#type)"><text x="70" y="114" class="mono" font-size="18" style="fill:var(--acc)">$ whoami</text></g>
+    <rect class="cursor" x="160" y="98" width="10" height="20" style="fill:var(--acc)" opacity="0">
+      <set attributeName="opacity" to="1" begin="1.3s"/>
+    </rect>
+    <text x="70" y="176" class="sans up" font-size="56" font-weight="800" fill="url(#name)" style="animation-delay:1.3s">Chandan Kumar K</text>
+    <text x="70" y="216" class="sans up" font-size="21" style="fill:var(--sub);animation-delay:1.8s">ML &amp; Deep Learning · Backend &amp; Monitoring Systems · Data Analytics</text>
+    <rect class="bar" x="70" y="236" width="140" height="4" rx="2" style="fill:var(--acc2)"/>
+
+    <!-- rotating status chips -->
+    <g class="mono" font-size="14">
+      <g class="chip" style="animation-delay:2.6s"><rect x="70" y="256" width="300" height="30" rx="15" style="fill:var(--acc)" opacity=".14"/><circle cx="88" cy="271" r="4" style="fill:var(--acc)"/><text x="100" y="276" style="fill:var(--acc)">model.fit() · CNN / Siamese / ViT</text></g>
+      <g class="chip" style="animation-delay:5.6s"><rect x="70" y="256" width="300" height="30" rx="15" style="fill:var(--acc3)" opacity=".14"/><circle cx="88" cy="271" r="4" style="fill:var(--acc3)"/><text x="100" y="276" style="fill:var(--acc3)">uvicorn api:app · FastAPI live</text></g>
+      <g class="chip" style="animation-delay:8.6s"><rect x="70" y="256" width="300" height="30" rx="15" style="fill:var(--acc2)" opacity=".14"/><circle cx="88" cy="271" r="4" style="fill:var(--acc2)"/><text x="100" y="276" style="fill:var(--acc2)">status: open to work 🚀</text></g>
+    </g>
   </g>
-  <g fill="#0B0B0C" stroke="#14B8A6" stroke-width="2">
-    <circle cx="860" cy="80" r="9"/><circle cx="860" cy="150" r="9"/><circle cx="860" cy="220" r="9"/>
-    <circle cx="960" cy="60" r="9"/><circle cx="960" cy="150" r="9"/><circle cx="960" cy="240" r="9"/>
-  </g>
-  <g fill="#F59E0B"><circle cx="1070" cy="110" r="10"/><circle cx="1070" cy="190" r="10"/></g>
-  <text x="70" y="118" font-family="JetBrains Mono, Consolas, monospace" font-size="18" fill="#14B8A6">$ whoami</text>
-  <text x="70" y="172" font-family="Segoe UI, Helvetica, Arial, sans-serif" font-size="52" font-weight="700" fill="#F5F5F5">Chandan Kumar K</text>
-  <text x="70" y="214" font-family="Segoe UI, Helvetica, Arial, sans-serif" font-size="21" fill="#A3B1BA">ML &amp; Deep Learning · Backend &amp; Monitoring Systems · Data Analytics</text>
-  <rect x="70" y="236" width="120" height="4" rx="2" fill="#F59E0B"/>
+  <rect x=".5" y=".5" width="1199" height="319" rx="18" fill="none" style="stroke:var(--grid)"/>
 </svg>
