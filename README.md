@@ -19,7 +19,7 @@
 
 ---
 
-### `$ cat about.md`
+### <img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=700&size=22&duration=1200&pause=600000&color=14B8A6&vCenter=true&repeat=false&width=360&height=36&lines=%24+cat+about.md" alt="$ cat about.md" height="36">
 
 I'm a **B.Tech Computer Science** graduate from **Presidency University, Bengaluru**. I build deep learning models for images, from biometrics to plant disease, and the backend systems that watch servers, websites and networks. I've published work at an **IEEE international conference** and in **IJISAE**.
 
@@ -50,7 +50,7 @@ Monitoring, security and ML-powered web apps with FastAPI + React
 
 ---
 
-### `$ ls ~/work` <sub>· click a project to open it</sub>
+### <img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=700&size=22&duration=1200&pause=600000&color=14B8A6&vCenter=true&repeat=false&width=360&height=36&lines=%24+ls+%7E%2Fwork" alt="$ ls ~/work" height="36"><br><sub>click a project to open it</sub>
 
 <details>
 <summary><b>📡 PulseWatch</b> · Linux server health monitoring and alerting</summary>
@@ -142,7 +142,7 @@ Multi-class classification of mango leaf diseases versus healthy leaves, using C
 
 ---
 
-### `$ stack --list`
+### <img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=700&size=22&duration=1200&pause=600000&color=14B8A6&vCenter=true&repeat=false&width=360&height=36&lines=%24+stack+--list" alt="$ stack --list" height="36">
 
 <table>
 <tr><td><b>Languages</b></td><td><img src="https://skillicons.dev/icons?i=python,js,html,css&theme=dark" height="40" alt="Python, JavaScript, HTML, CSS"></td></tr>
@@ -173,7 +173,7 @@ Multi-class classification of mango leaf diseases versus healthy leaves, using C
 
 ---
 
-### `$ git log --graph`
+### <img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=700&size=22&duration=1200&pause=600000&color=14B8A6&vCenter=true&repeat=false&width=360&height=36&lines=%24+git+log+--graph" alt="$ git log --graph" height="36">
 
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/Chandankumark28/Chandankumark28/output/snake-dark.svg">
@@ -182,7 +182,7 @@ Multi-class classification of mango leaf diseases versus healthy leaves, using C
 
 ---
 
-### `$ ./visitor.sh` <sub>· pick your path</sub>
+### <img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=700&size=22&duration=1200&pause=600000&color=14B8A6&vCenter=true&repeat=false&width=360&height=36&lines=%24+.%2Fvisitor.sh" alt="$ ./visitor.sh" height="36"><br><sub>pick your path</sub>
 
 <details>
 <summary>🧑‍💼 <b>I'm hiring</b></summary>
