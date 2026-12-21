@@ -185,7 +185,7 @@ Multi-class classification of mango leaf diseases versus healthy leaves, using C
 ### <img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=700&size=22&duration=1200&pause=600000&color=14B8A6&vCenter=true&repeat=false&width=360&height=36&lines=Let%27s+Connect" alt="Let's Connect" height="36"><br><sub>pick your path</sub>
 
 <details>
-<summary>🧑‍💼 <b>I'm hiring</b></summary>
+<summary>🧑‍💼 <b>Recruiter? I'm open to work</b></summary>
 <br>
 
 I'm looking for **entry-level roles** in software engineering, ML / data science, backend or SRE / monitoring. I bring:
@@ -198,14 +198,14 @@ I'm looking for **entry-level roles** in software engineering, ML / data science
 </details>
 
 <details>
-<summary>🔬 <b>I want to collaborate on research</b></summary>
+<summary>🔬 <b>Researcher? Let's collaborate</b></summary>
 <br>
 
 I'm interested in biometric authentication, medical and agricultural image classification, and ML for network security. If you're working on any of these, [open a discussion](https://github.com/Chandankumark28/Chandankumark28/issues/new?title=Research%20collab%3A%20&body=Hi%20Chandan%2C%20I%27m%20working%20on%20...) and tell me about it.
 </details>
 
 <details>
-<summary>🤝 <b>I want to build something together</b></summary>
+<summary>🤝 <b>Developer? Let's build together</b></summary>
 <br>
 
 Have an idea for an ML model, a dashboard or a monitoring tool? [Open an issue](https://github.com/Chandankumark28/Chandankumark28/issues/new?title=Project%20idea%3A%20&body=What%20I%20want%20to%20build%3A%0A) and let's talk.
